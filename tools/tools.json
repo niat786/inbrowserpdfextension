@@ -1,0 +1,463 @@
+[
+  {
+    "id": "merge-pdf",
+    "name": "Merge PDF",
+    "group": "Organize PDF",
+    "slug": "merge-pdf",
+    "summary": "Combine several PDFs into one file, in the order you choose.",
+    "synonyms": [
+      "combine",
+      "join",
+      "unite"
+    ]
+  },
+  {
+    "id": "split-pdf",
+    "name": "Split PDF",
+    "group": "Organize PDF",
+    "slug": "split-pdf",
+    "summary": "Save selected pages or page ranges as a new PDF.",
+    "synonyms": [
+      "separate",
+      "divide",
+      "range"
+    ]
+  },
+  {
+    "id": "remove-pdf-pages",
+    "name": "Remove PDF pages",
+    "group": "Organize PDF",
+    "slug": "remove-pdf-pages",
+    "summary": "Delete blank, duplicate, or unwanted pages after seeing thumbnails.",
+    "synonyms": [
+      "delete pages",
+      "drop pages"
+    ]
+  },
+  {
+    "id": "extract-pdf-pages",
+    "name": "Extract PDF pages",
+    "group": "Organize PDF",
+    "slug": "extract-pdf-pages",
+    "summary": "Copy selected pages into a new PDF and leave the original alone.",
+    "synonyms": [
+      "pull pages",
+      "save pages"
+    ]
+  },
+  {
+    "id": "organize-pdf",
+    "name": "Organize PDF",
+    "group": "Organize PDF",
+    "slug": "organize-pdf",
+    "summary": "Reorder, rotate, duplicate, or delete pages across one or more files.",
+    "synonyms": [
+      "reorder",
+      "rearrange",
+      "sort pages"
+    ]
+  },
+  {
+    "id": "scan-to-pdf",
+    "name": "Scan to PDF",
+    "group": "Organize PDF",
+    "slug": "scan-to-pdf",
+    "summary": "Turn camera photos into a multi-page PDF on this device.",
+    "synonyms": [
+      "camera",
+      "scan",
+      "photos"
+    ]
+  },
+  {
+    "id": "compress-pdf",
+    "name": "Compress PDF",
+    "group": "Optimize PDF",
+    "slug": "compress-pdf",
+    "summary": "Make a PDF smaller. Balanced is the preset.",
+    "synonyms": [
+      "shrink",
+      "smaller",
+      "reduce size"
+    ]
+  },
+  {
+    "id": "repair-pdf",
+    "name": "Repair PDF",
+    "group": "Optimize PDF",
+    "slug": "repair-pdf",
+    "summary": "Rebuild a PDF that will not open and save a fresh copy.",
+    "synonyms": [
+      "fix",
+      "corrupt",
+      "broken"
+    ]
+  },
+  {
+    "id": "ocr-pdf",
+    "name": "OCR PDF",
+    "group": "Optimize PDF",
+    "slug": "ocr-pdf",
+    "summary": "Make printed English text in a scan searchable.",
+    "synonyms": [
+      "searchable",
+      "recognize text"
+    ]
+  },
+  {
+    "id": "jpg-to-pdf",
+    "name": "JPG to PDF",
+    "group": "Convert to PDF",
+    "slug": "jpg-to-pdf",
+    "summary": "Combine photos into one PDF, fitted to the photo or to A4.",
+    "synonyms": [
+      "jpeg",
+      "image to pdf",
+      "photo to pdf"
+    ]
+  },
+  {
+    "id": "word-to-pdf",
+    "name": "Word to PDF",
+    "group": "Convert to PDF",
+    "slug": "word-to-pdf",
+    "summary": "Turn a Word document into a PDF on this device.",
+    "synonyms": [
+      "docx",
+      "doc",
+      "word"
+    ]
+  },
+  {
+    "id": "powerpoint-to-pdf",
+    "name": "PowerPoint to PDF",
+    "group": "Convert to PDF",
+    "slug": "powerpoint-to-pdf",
+    "summary": "Turn each slide into a fixed PDF page.",
+    "synonyms": [
+      "pptx",
+      "slides",
+      "powerpoint"
+    ]
+  },
+  {
+    "id": "excel-to-pdf",
+    "name": "Excel to PDF",
+    "group": "Convert to PDF",
+    "slug": "excel-to-pdf",
+    "summary": "Turn a workbook into a printable PDF.",
+    "synonyms": [
+      "xlsx",
+      "spreadsheet",
+      "excel"
+    ]
+  },
+  {
+    "id": "html-to-pdf",
+    "name": "HTML to PDF",
+    "group": "Convert to PDF",
+    "slug": "html-to-pdf",
+    "summary": "Convert a self-contained HTML file into a PDF.",
+    "synonyms": [
+      "html",
+      "webpage file"
+    ]
+  },
+  {
+    "id": "pdf-to-jpg",
+    "name": "PDF to JPG",
+    "group": "Convert from PDF",
+    "slug": "pdf-to-jpg",
+    "summary": "Export pages as JPG, PNG, or WebP images.",
+    "synonyms": [
+      "images",
+      "png",
+      "webp",
+      "export images"
+    ]
+  },
+  {
+    "id": "pdf-to-word",
+    "name": "PDF to Word",
+    "group": "Convert from PDF",
+    "slug": "pdf-to-word",
+    "summary": "Create an editable Word document from a PDF.",
+    "synonyms": [
+      "docx",
+      "word"
+    ]
+  },
+  {
+    "id": "pdf-to-powerpoint",
+    "name": "PDF to PowerPoint",
+    "group": "Convert from PDF",
+    "slug": "pdf-to-powerpoint",
+    "summary": "Place each PDF page on its own slide.",
+    "synonyms": [
+      "pptx",
+      "slides"
+    ]
+  },
+  {
+    "id": "pdf-to-excel",
+    "name": "PDF to Excel",
+    "group": "Convert from PDF",
+    "slug": "pdf-to-excel",
+    "summary": "Move tables from a PDF into an Excel workbook.",
+    "synonyms": [
+      "xlsx",
+      "tables",
+      "spreadsheet"
+    ]
+  },
+  {
+    "id": "pdf-to-pdfa",
+    "name": "PDF to PDF/A",
+    "group": "Convert from PDF",
+    "slug": "pdf-to-pdfa",
+    "summary": "Save an archival PDF/A-2b copy.",
+    "synonyms": [
+      "pdfa",
+      "archive",
+      "archival"
+    ]
+  },
+  {
+    "id": "rotate-pdf",
+    "name": "Rotate PDF",
+    "group": "Edit PDF",
+    "slug": "rotate-pdf",
+    "summary": "Turn pages 90 degrees at a time.",
+    "synonyms": [
+      "turn",
+      "sideways",
+      "landscape"
+    ]
+  },
+  {
+    "id": "add-page-numbers",
+    "name": "Add page numbers",
+    "group": "Edit PDF",
+    "slug": "add-page-numbers",
+    "summary": "Add a header or footer page number.",
+    "synonyms": [
+      "paginate",
+      "number pages",
+      "folio"
+    ]
+  },
+  {
+    "id": "watermark-pdf",
+    "name": "Watermark PDF",
+    "group": "Edit PDF",
+    "slug": "watermark-pdf",
+    "summary": "Stamp DRAFT, CONFIDENTIAL, or your own text on each page.",
+    "synonyms": [
+      "stamp",
+      "draft",
+      "confidential"
+    ]
+  },
+  {
+    "id": "crop-pdf",
+    "name": "Crop PDF",
+    "group": "Edit PDF",
+    "slug": "crop-pdf",
+    "summary": "Trim margins or keep only the area you draw.",
+    "synonyms": [
+      "trim",
+      "margins",
+      "cut"
+    ]
+  },
+  {
+    "id": "edit-pdf",
+    "name": "Edit PDF",
+    "group": "Edit PDF",
+    "slug": "edit-pdf",
+    "summary": "Change text, or add text, images, shapes, and highlights.",
+    "synonyms": [
+      "annotate",
+      "change text"
+    ]
+  },
+  {
+    "id": "pdf-forms",
+    "name": "PDF Forms",
+    "group": "Edit PDF",
+    "slug": "pdf-forms",
+    "summary": "Fill text fields, checkboxes, radio buttons, and dropdowns.",
+    "synonyms": [
+      "fill form",
+      "acroform",
+      "form"
+    ]
+  },
+  {
+    "id": "unlock-pdf",
+    "name": "Unlock PDF",
+    "group": "PDF security",
+    "slug": "unlock-pdf",
+    "summary": "Save a copy you are allowed to open without its password.",
+    "synonyms": [
+      "decrypt",
+      "remove password",
+      "password"
+    ]
+  },
+  {
+    "id": "protect-pdf",
+    "name": "Protect PDF",
+    "group": "PDF security",
+    "slug": "protect-pdf",
+    "summary": "Add an AES-256 password before you share the file.",
+    "synonyms": [
+      "encrypt",
+      "password",
+      "lock"
+    ]
+  },
+  {
+    "id": "sign-pdf",
+    "name": "Sign PDF",
+    "group": "PDF security",
+    "slug": "sign-pdf",
+    "summary": "Draw, type, or place a signature on the page.",
+    "synonyms": [
+      "signature",
+      "initials",
+      "sign"
+    ]
+  },
+  {
+    "id": "redact-pdf",
+    "name": "Redact PDF",
+    "group": "PDF security",
+    "slug": "redact-pdf",
+    "summary": "Black out sensitive text and images so they cannot be copied back.",
+    "synonyms": [
+      "black out",
+      "censor",
+      "redaction"
+    ]
+  },
+  {
+    "id": "compare-pdf",
+    "name": "Compare PDFs",
+    "group": "PDF security",
+    "slug": "compare-pdf",
+    "summary": "Highlight visual changes between two PDFs.",
+    "synonyms": [
+      "diff",
+      "compare",
+      "changes"
+    ]
+  },
+  {
+    "id": "ai-pdf-summarizer",
+    "name": "AI PDF Summarizer",
+    "group": "PDF intelligence",
+    "slug": "ai-pdf-summarizer",
+    "summary": "Summarize a report on this device. The file is not sent to a cloud model.",
+    "synonyms": [
+      "summary",
+      "tldr",
+      "summarize"
+    ]
+  },
+  {
+    "id": "pdf-to-markdown",
+    "name": "PDF to Markdown",
+    "group": "PDF intelligence",
+    "slug": "pdf-to-markdown",
+    "summary": "Turn headings, lists, and paragraphs into Markdown.",
+    "synonyms": [
+      "md",
+      "markdown",
+      "obsidian"
+    ]
+  },
+  {
+    "id": "e-invoice-studio",
+    "name": "E-invoice Studio",
+    "group": "E-invoices",
+    "slug": "e-invoice-studio",
+    "summary": "Open UBL, CII, or ZUGFeRD invoices and check the core fields locally.",
+    "synonyms": [
+      "zugferd",
+      "factur-x",
+      "ubl",
+      "cii",
+      "invoice"
+    ]
+  },
+  {
+    "id": "inspect-pdf",
+    "name": "Inspect PDF",
+    "group": "More PDF tools",
+    "slug": "inspect-pdf",
+    "summary": "Look at the structure of a PDF on this device.",
+    "synonyms": [
+      "info",
+      "properties",
+      "structure"
+    ]
+  },
+  {
+    "id": "remove-pdf-metadata",
+    "name": "Remove PDF metadata",
+    "group": "More PDF tools",
+    "slug": "remove-pdf-metadata",
+    "summary": "Strip author names and other hidden document info.",
+    "synonyms": [
+      "metadata",
+      "privacy",
+      "author"
+    ]
+  },
+  {
+    "id": "text-to-pdf",
+    "name": "Text to PDF",
+    "group": "More PDF tools",
+    "slug": "text-to-pdf",
+    "summary": "Make a PDF from plain text.",
+    "synonyms": [
+      "txt",
+      "plain text"
+    ]
+  },
+  {
+    "id": "extract-pdf-images",
+    "name": "Extract PDF images",
+    "group": "More PDF tools",
+    "slug": "extract-pdf-images",
+    "summary": "Save the images embedded in a PDF.",
+    "synonyms": [
+      "embedded images",
+      "pull images"
+    ]
+  },
+  {
+    "id": "pdf-to-text",
+    "name": "PDF to text",
+    "group": "More PDF tools",
+    "slug": "pdf-to-text",
+    "summary": "Copy the text out of a PDF.",
+    "synonyms": [
+      "extract text",
+      "txt",
+      "copy text"
+    ]
+  },
+  {
+    "id": "batch-pdf",
+    "name": "Batch PDF",
+    "group": "More PDF tools",
+    "slug": "batch-pdf",
+    "summary": "Run the same action on several PDFs.",
+    "synonyms": [
+      "bulk",
+      "many files"
+    ]
+  }
+]

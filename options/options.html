@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script src="../shared/theme-init.js"></script>
+  <title>Settings | InBrowserPDF</title>
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <img src="../icons/icon-128.png" alt="" width="44" height="44">
+      <div>
+        <h1>Settings</h1>
+        <p class="privacy-line"><span class="dot" aria-hidden="true"></span>InBrowserPDF · Settings stay on this device</p>
+      </div>
+    </header>
+
+    <form id="options-form">
+      <h2 class="section-title">General</h2>
+
+      <fieldset class="setting">
+        <legend class="visually-hidden">Theme</legend>
+        <div class="setting-text">
+          <span class="setting-title" aria-hidden="true">Theme</span>
+          <span class="setting-desc">Popup and settings colors.</span>
+        </div>
+        <div class="segmented">
+          <label for="theme-system">
+            <input id="theme-system" type="radio" name="theme" value="system">
+            <span id="theme-system-label">System</span>
+          </label>
+          <label for="theme-light">
+            <input id="theme-light" type="radio" name="theme" value="light">
+            <span>Light</span>
+          </label>
+          <label for="theme-dark">
+            <input id="theme-dark" type="radio" name="theme" value="dark">
+            <span>Dark</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="setting">
+        <div class="setting-text">
+          <label class="setting-title" for="context-menu">Right-click menu</label>
+          <span class="setting-desc" id="context-menu-desc">Show "Open in InBrowserPDF" on PDF links and PDF pages.</span>
+        </div>
+        <span class="switch">
+          <span class="switch-label" aria-hidden="true">Off</span>
+          <input id="context-menu" type="checkbox" role="switch" aria-describedby="context-menu-desc">
+        </span>
+      </div>
+
+      <div class="setting">
+        <div class="setting-text">
+          <span class="setting-title" id="file-access-title">Local files</span>
+          <span class="setting-desc" id="file-access-desc">Open PDFs from this computer (file:// pages). Chrome needs your permission once.</span>
+        </div>
+        <div class="setting-control">
+          <span id="file-access-state" class="state">Checking…</span>
+          <button type="button" class="button" id="file-access-button" aria-describedby="file-access-title file-access-desc" hidden>Allow in Chrome</button>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div class="setting-text">
+          <label class="setting-title" for="site-origin">Open tools on</label>
+          <span class="setting-desc">Use a local address only while testing the site on this computer.</span>
+        </div>
+        <select id="site-origin"></select>
+      </div>
+
+      <h2 class="section-title">Pinned tools</h2>
+      <fieldset class="setting setting-stack">
+        <legend class="visually-hidden">Pinned tools</legend>
+        <span class="setting-desc">The four tools shown first in the popup's All tools tab.</span>
+        <div class="pin-grid">
+          <label for="pin-0"><span>Pin 1</span><select id="pin-0"></select></label>
+          <label for="pin-1"><span>Pin 2</span><select id="pin-1"></select></label>
+          <label for="pin-2"><span>Pin 3</span><select id="pin-2"></select></label>
+          <label for="pin-3"><span>Pin 4</span><select id="pin-3"></select></label>
+        </div>
+      </fieldset>
+    </form>
+
+    <h2 class="section-title">Privacy and data</h2>
+    <div class="setting">
+      <div class="setting-text">
+        <span class="setting-title">Clear local data</span>
+        <span class="setting-desc">Removes your theme, site choice, pins and recent tools from this device. PDFs are never stored.</span>
+      </div>
+      <button type="button" class="button danger" id="clear-data">Clear data</button>
+    </div>
+
+    <footer>
+      <a id="site-link" href="https://inbrowserpdf.app/" target="_blank" rel="noopener">InBrowserPDF.app</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://inbrowserpdf.app/privacy-first/" target="_blank" rel="noopener">How privacy works</a>
+      <span aria-hidden="true">·</span>
+      <span id="version"></span>
+    </footer>
+  </main>
+
+  <p id="options-status" class="toast" role="status" aria-live="polite"></p>
+
+  <dialog id="clear-dialog" aria-labelledby="clear-title">
+    <h2 id="clear-title">Clear local data?</h2>
+    <p>This resets your theme, site choice, pinned tools and recent tools on this device. It can't be undone.</p>
+    <form method="dialog">
+      <button class="button" value="cancel" autofocus>Cancel</button>
+      <button class="button danger-solid" value="clear">Clear data</button>
+    </form>
+  </dialog>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

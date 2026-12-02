@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script src="../shared/theme-init.js"></script>
+  <title>InBrowserPDF</title>
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <section id="welcome">
+    <img src="../icons/icon-128.png" alt="" width="56" height="56">
+    <h1>Open any PDF in InBrowserPDF</h1>
+    <p>Find PDFs on the page you're viewing and open them in a tool with one click. The file goes straight from this browser to the tool.</p>
+    <ul class="trust">
+      <li>No upload</li>
+      <li>No account</li>
+      <li>No tracking</li>
+    </ul>
+    <p class="muted">Tip: pin InBrowserPDF from the extensions menu so the icon stays in your toolbar.</p>
+    <button type="button" class="primary" id="welcome-continue">Get started</button>
+  </section>
+
+  <div id="launcher" hidden>
+    <header class="top">
+      <img src="../icons/icon-48.png" alt="" width="24" height="24">
+      <div class="brand">
+        <h1>InBrowserPDF</h1>
+        <p class="privacy-line"><span class="dot" aria-hidden="true"></span>On-device · No upload</p>
+      </div>
+      <button type="button" class="menu-button" id="menu-button" popovertarget="menu" aria-haspopup="menu">Menu</button>
+      <div id="menu" popover role="menu" aria-labelledby="menu-button">
+        <button type="button" role="menuitem" data-action="settings">Settings</button>
+        <button type="button" role="menuitem" data-action="site">Open InBrowserPDF.app</button>
+        <button type="button" role="menuitem" data-action="privacy">How privacy works</button>
+      </div>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-page" aria-selected="true" aria-controls="page-view">This page</button>
+      <button type="button" role="tab" id="tab-tools" aria-selected="false" aria-controls="tools-view">All tools</button>
+    </div>
+
+    <main id="page-view" role="tabpanel" aria-labelledby="tab-page">
+      <p id="page-note" class="note" hidden></p>
+      <p id="page-status" class="status" role="status">Looking for PDFs…</p>
+      <p id="remote-hint" class="hint" hidden>PDFs marked <strong>Other site</strong> are hosted elsewhere. Open one, then click InBrowserPDF again on its tab.</p>
+      <ul id="pdf-list" class="pdf-list"></ul>
+      <section id="actions-section" hidden aria-labelledby="actions-title">
+        <h2 id="actions-title">Open in a tool</h2>
+        <div id="actions" class="actions"></div>
+      </section>
+      <p id="handoff-status" class="status" role="status"></p>
+    </main>
+
+    <main id="tools-view" role="tabpanel" aria-labelledby="tab-tools" hidden>
+      <search>
+        <form id="search-form">
+          <label class="visually-hidden" for="tool-search">Search tools</label>
+          <input id="tool-search" type="search" placeholder="Search tools, e.g. compress, word, sign" autocomplete="off" enterkeyhint="search">
+        </form>
+      </search>
+      <p id="tools-hint" class="note" hidden></p>
+      <div id="browse">
+        <section aria-labelledby="pins-title">
+          <h2 id="pins-title">Pinned</h2>
+          <div id="pins" class="pins"></div>
+        </section>
+        <section id="recent-section" aria-labelledby="recent-title" hidden>
+          <h2 id="recent-title">Recent</h2>
+          <div id="recent" class="tool-list"></div>
+        </section>
+        <div id="groups"></div>
+      </div>
+      <section id="results-section" hidden aria-labelledby="search-status">
+        <h2 id="search-status" role="status"></h2>
+        <div id="results" class="tool-list"></div>
+      </section>
+    </main>
+
+    <footer>Files go from this browser to the tool. Nothing is uploaded.</footer>
+  </div>
+  <script src="../shared/welcome-init.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

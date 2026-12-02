@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "InBrowserPDF Chrome Extension",
+  "version": "0.3.1",
+  "description": "Find PDFs on any page and open them in InBrowserPDF's local tools. No upload, no tracking.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqp7go8lG0pTyW1NVkHaUHccRoHYAaQs88JLEPOi5eEp/6s3YN1m52puGt05mqVLAesY9oLS5I6HIRAOFUvGMBE6GdieJEz7TC0nqMtNa1boVMLIzzQktRwu5Cdv6Nwl+RqOll/FytYRBijJgT0vScl3V6DIP+XeY9e0JF2SNQiSRCnlh5mK8OH9Hg0VggIQRsvTUp5+JFogE4d89gtM7CEI2ldlVlmMWJGm8oQONbK3GivGGgtrd0z5MG5L1mANWa7J23XHEB77fqhZd8mXQtc/PPVnaetgQd97DLdJX3rglJJKS8jPB6YHC7wck8xmCqe4QTdYo/dpqFpg5IIhGkwIDAQAB",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "InBrowserPDF",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage", "offscreen", "contextMenus"],
+  "externally_connectable": {
+    "matches": [
+      "https://inbrowserpdf.app/*",
+      "http://localhost/*",
+      "http://127.0.0.1/*"
+    ]
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "minimum_chrome_version": "123"
+}
